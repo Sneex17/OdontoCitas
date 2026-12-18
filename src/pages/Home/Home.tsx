@@ -3,22 +3,15 @@ import './Home.css'
 
 interface HomeProps {
   user: SessionUser
-  onLogout: () => void
+  hint: string
 }
 
-// Pantalla temporal tras iniciar sesión.
-function Home({ user, onLogout }: HomeProps) {
+function Home({ user, hint }: HomeProps) {
   return (
-    <main className="home">
-      <section className="home-card">
-        <p className="home-label">Sesión iniciada como</p>
-        <h1>{user.name}</h1>
-        <p className="home-email">{user.email}</p>
-        <button type="button" className="btn-secondary" onClick={onLogout}>
-          Cerrar sesión
-        </button>
-      </section>
-    </main>
+    <section className="home">
+      <h1>Hola, {user.name}</h1>
+      <p>Te damos la bienvenida a OdontoCitas. {hint}</p>
+    </section>
   )
 }
 
