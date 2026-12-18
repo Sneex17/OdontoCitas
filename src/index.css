@@ -1,3 +1,31 @@
+:root {
+  --bg: #f3f7f8;
+  --surface: #ffffff;
+  --border: #e1e8eb;
+  --border-strong: #c7d3d8;
+  --text: #3d4b52;
+  --text-strong: #1c2a31;
+  --text-muted: #6b7b83;
+
+  --primary: #0f7c8a;
+  --primary-hover: #0b6672;
+  --primary-soft: #e3f3f5;
+  --focus-ring: rgba(15, 124, 138, 0.25);
+
+  --danger: #b42318;
+  --danger-soft: #fdecea;
+
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 8px 24px rgba(16, 24, 40, 0.06);
+
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
 *,
 *::before,
 *::after {
@@ -6,5 +34,4 @@
 
 body {
   margin: 0;
-  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
 }
