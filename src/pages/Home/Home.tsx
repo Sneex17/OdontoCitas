@@ -1,11 +1,17 @@
-import React from 'react'
+import type { SessionUser } from '../../auth/session'
 import './Home.css'
 
-function Home() {
+interface HomeProps {
+  user: SessionUser
+  hint: string
+}
+
+function Home({ user, hint }: HomeProps) {
   return (
-    <div>
-      
-    </div>
+    <section className="home">
+      <h1>Hola, {user.name}</h1>
+      <p>Te damos la bienvenida a OdontoCitas. {hint}</p>
+    </section>
   )
 }
 
